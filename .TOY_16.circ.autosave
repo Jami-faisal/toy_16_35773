@@ -1741,9 +1741,6 @@
     <comp lib="0" loc="(200,440)" name="Tunnel">
       <a name="label" val="reset"/>
     </comp>
-    <comp lib="0" loc="(390,90)" name="Pin">
-      <a name="appearance" val="NewPins"/>
-    </comp>
     <comp lib="0" loc="(630,130)" name="Clock">
       <a name="appearance" val="NewPins"/>
     </comp>
@@ -1904,7 +1901,7 @@
       <a name="label" val="r15"/>
       <a name="width" val="16"/>
     </comp>
-    <comp lib="0" loc="(850,410)" name="Pin">
+    <comp lib="0" loc="(840,350)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="label" val="ReadDataA"/>
       <a name="labelloc" val="east"/>
@@ -1927,12 +1924,13 @@
     <comp lib="0" loc="(970,650)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="label" val="ReadAddrA"/>
+      <a name="radix" val="16"/>
       <a name="width" val="4"/>
     </comp>
     <comp lib="2" loc="(230,210)" name="Demultiplexer">
       <a name="select" val="4"/>
     </comp>
-    <comp lib="2" loc="(850,410)" name="Multiplexer">
+    <comp lib="2" loc="(860,410)" name="Multiplexer">
       <a name="facing" val="west"/>
       <a name="select" val="4"/>
       <a name="width" val="16"/>
@@ -2197,32 +2195,34 @@
     <wire from="(700,1870)" to="(750,1870)"/>
     <wire from="(720,1670)" to="(760,1670)"/>
     <wire from="(730,1790)" to="(760,1790)"/>
+    <wire from="(840,350)" to="(850,350)"/>
+    <wire from="(850,350)" to="(850,410)"/>
+    <wire from="(850,410)" to="(860,410)"/>
     <wire from="(860,490)" to="(860,630)"/>
-    <wire from="(860,490)" to="(870,490)"/>
+    <wire from="(860,490)" to="(880,490)"/>
     <wire from="(860,630)" to="(980,630)"/>
     <wire from="(870,1140)" to="(870,1210)"/>
     <wire from="(870,1210)" to="(890,1210)"/>
     <wire from="(880,1290)" to="(880,1320)"/>
     <wire from="(880,1290)" to="(910,1290)"/>
     <wire from="(880,1320)" to="(940,1320)"/>
-    <wire from="(890,330)" to="(900,330)"/>
-    <wire from="(890,340)" to="(910,340)"/>
-    <wire from="(890,350)" to="(930,350)"/>
-    <wire from="(890,360)" to="(940,360)"/>
-    <wire from="(890,370)" to="(950,370)"/>
-    <wire from="(890,380)" to="(960,380)"/>
-    <wire from="(890,390)" to="(970,390)"/>
-    <wire from="(890,400)" to="(980,400)"/>
-    <wire from="(890,410)" to="(990,410)"/>
-    <wire from="(890,420)" to="(1000,420)"/>
-    <wire from="(890,430)" to="(1010,430)"/>
-    <wire from="(890,440)" to="(1020,440)"/>
-    <wire from="(890,450)" to="(1030,450)"/>
-    <wire from="(890,460)" to="(1040,460)"/>
-    <wire from="(890,470)" to="(1050,470)"/>
-    <wire from="(890,480)" to="(1100,480)"/>
     <wire from="(900,20)" to="(1100,20)"/>
     <wire from="(900,20)" to="(900,330)"/>
+    <wire from="(900,340)" to="(910,340)"/>
+    <wire from="(900,350)" to="(930,350)"/>
+    <wire from="(900,360)" to="(940,360)"/>
+    <wire from="(900,370)" to="(950,370)"/>
+    <wire from="(900,380)" to="(960,380)"/>
+    <wire from="(900,390)" to="(970,390)"/>
+    <wire from="(900,400)" to="(980,400)"/>
+    <wire from="(900,410)" to="(990,410)"/>
+    <wire from="(900,420)" to="(1000,420)"/>
+    <wire from="(900,430)" to="(1010,430)"/>
+    <wire from="(900,440)" to="(1020,440)"/>
+    <wire from="(900,450)" to="(1030,450)"/>
+    <wire from="(900,460)" to="(1040,460)"/>
+    <wire from="(900,470)" to="(1050,470)"/>
+    <wire from="(900,480)" to="(1100,480)"/>
     <wire from="(910,50)" to="(1100,50)"/>
     <wire from="(910,50)" to="(910,340)"/>
     <wire from="(930,1140)" to="(940,1140)"/>
